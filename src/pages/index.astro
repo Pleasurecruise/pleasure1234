@@ -10,16 +10,16 @@ import Home from '../components/icons/Home.astro';
 const base = import.meta.env.BASE_URL;
 const lines = [
   [{ kind: 'text' as const, text: "Hi. I'm  " }, { kind: 'ann' as const, text: 'Pleasure1234.', direction: 'ne' as const, color: 'red' as const, note: '@yiming9876', href: 'https://x.com/yiming9876', icon: X }],
-  [{ kind: 'text' as const, text: 'I ' }, { kind: 'ann' as const, text: 'shoot', direction: 'nw' as const, color: 'green' as const, note: 'moment', href: 'https://moment.you-find.me', icon: Camera }, { kind: 'text' as const, text: ' the road.' }],
-  [{ kind: 'text' as const, text: 'I ' }, { kind: 'ann' as const, text: 'talk', direction: 'w' as const, color: 'amber' as const, note: 'memos', href: 'https://memos.you-find.me', icon: Brain }, { kind: 'text' as const, text: ' to the wind.' }],
-  [{ kind: 'text' as const, text: 'I let ' }, { kind: 'ann' as const, text: 'it', direction: 'sw' as const, color: 'blue' as const, note: 'blog', href: 'https://knowledge.you-find.me', icon: Book }, { kind: 'text' as const, text: ' all settle.' }],
-  [{ kind: 'text' as const, text: 'learn ' }, { kind: 'ann' as const, text: 'more', direction: 's' as const, color: 'purple' as const, note: 'you-find.me', href: 'https://you-find.me', icon: Home }, { kind: 'text' as const, text: ' about me.' }, { kind: 'audio' as const, src: `${base}cat.mp3` }],
+  [{ kind: 'text' as const, text: 'I ' }, { kind: 'ann' as const, text: 'shoot', direction: 'nw' as const, color: 'green' as const, note: 'moment', href: 'https://moment.kawa.ee', icon: Camera }, { kind: 'text' as const, text: ' the road.' }],
+  [{ kind: 'text' as const, text: 'I ' }, { kind: 'ann' as const, text: 'talk', direction: 'w' as const, color: 'amber' as const, note: 'memos', href: 'https://memos.kawa.ee', icon: Brain }, { kind: 'text' as const, text: ' to the wind.' }],
+  [{ kind: 'text' as const, text: 'I let ' }, { kind: 'ann' as const, text: 'it', direction: 'sw' as const, color: 'blue' as const, note: 'blog', href: 'https://knowledge.kawa.ee', icon: Book }, { kind: 'text' as const, text: ' all settle.' }],
+  [{ kind: 'text' as const, text: 'learn ' }, { kind: 'ann' as const, text: 'more', direction: 's' as const, color: 'purple' as const, note: 'kawa.ee', href: 'https://kawa.ee', icon: Home }, { kind: 'text' as const, text: ' about me.' }, { kind: 'audio' as const, src: `${base}cat.mp3` }],
 ];
 ---
 
 <Layout
   title="Pleasure1234"
-  description="Pleasure1234 (Yiming Wang): photos on Moment, short notes on Memos, long-form writing on the blog, and more at you-find.me."
+  description="Pleasure1234 (Yiming Wang): photos on Moment, short notes on Memos, long-form writing on the blog, and more at kawa.ee."
 >
   <script
     slot="head"
@@ -29,7 +29,7 @@ const lines = [
       '@type': 'Person',
       name: 'Yiming Wang',
       alternateName: 'Pleasure1234',
-      url: 'https://you-find.me/',
+      url: 'https://kawa.ee/',
       image: 'https://oh.you-find.me/avatar.png',
       sameAs: [
         'https://oh.you-find.me/',

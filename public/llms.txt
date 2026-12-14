@@ -4,11 +4,11 @@
 
 ## Sites
 
-- [you-find.me](https://you-find.me/): Personal site with CV, story, social links and an AI chat. Full profile at https://you-find.me/llms.txt
-- [Blog](https://knowledge.you-find.me/): Public multilingual long-form writing. Index at https://knowledge.you-find.me/llms.txt
-- [Memos](https://memos.you-find.me/): Short notes and thoughts. Index at https://memos.you-find.me/llms.txt
-- [Moment](https://moment.you-find.me/): Photo gallery, journey map, collections and guestbook. Index at https://moment.you-find.me/llms.txt
-- [My Design](https://design.you-find.me/): Personal design system. Index at https://design.you-find.me/llms.txt
+- [kawa.ee](https://kawa.ee/): Personal site with CV, story, social links and an AI chat. Full profile at https://kawa.ee/llms.txt
+- [Blog](https://knowledge.kawa.ee/): Public multilingual long-form writing. Index at https://knowledge.kawa.ee/llms.txt
+- [Memos](https://memos.kawa.ee/): Short notes and thoughts. Index at https://memos.kawa.ee/llms.txt
+- [Moment](https://moment.kawa.ee/): Photo gallery, journey map, collections and guestbook. Index at https://moment.kawa.ee/llms.txt
+- [My Design](https://design.kawa.ee/): Personal design system. Index at https://design.kawa.ee/llms.txt
 
 ## Elsewhere
 
